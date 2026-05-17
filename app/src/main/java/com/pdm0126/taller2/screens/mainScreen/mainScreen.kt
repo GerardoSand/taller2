@@ -52,6 +52,7 @@ fun RestaurantListScreen(
                 }
             )
         }
+        //
     ) { paddingValues ->
         LazyColumn(
             modifier = Modifier
