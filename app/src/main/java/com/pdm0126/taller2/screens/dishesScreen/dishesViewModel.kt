@@ -9,7 +9,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
 class DishesViewModel : ViewModel() {
-    // Instancia directa por falta de DI. En producción esto se inyecta.
     private val repository: RestaurantRepository = RestaurantRepositoryImpl()
 
     // El estado es nullable para manejar el estado de carga o error
