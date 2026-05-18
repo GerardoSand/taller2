@@ -38,6 +38,7 @@ fun RestaurantListScreen(
                 map.getOrPut(category) { mutableListOf() }.add(restaurant)
             }
         }
+
         map.toSortedMap()
     }
 
